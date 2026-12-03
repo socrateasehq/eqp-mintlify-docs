@@ -7,7 +7,7 @@ Every test in an assessment and every AI interview carries its own **proctoring 
 
 ## Available Settings
 
-Each test has the proctoring toggles below. The two marked **Paid** are [paid options](#paid-options), available on tests inside an assessment.
+The two options marked **Paid** are [paid options](#paid-options). The rest are free.
 
 | Setting | What It Does |
 |---|---|
@@ -22,15 +22,13 @@ Each test has the proctoring toggles below. The two marked **Paid** are [paid op
 | **Enforce Full Screen** | Candidates cannot take the test without entering full-screen mode. |
 | **Enforce Desktop** | Candidates can only use a desktop or laptop. |
 | **Record User Session** | Records the candidate's screen and actions (mouse clicks, keyboard typing) as they attempt the test. |
-| **Auxiliary Device** | Candidates must pair their phone as a second camera watching their hands, keyboard, and screen. Its **Room video** sub-option also has the candidate record a 360° video of the room on the phone before the test. |
-| **Candidate Video Recording** <Badge color="orange" size="sm">Paid</Badge> | Records the candidate's webcam video for the whole test. |
+| **Auxiliary Device** | Candidates must pair their phone as a second camera watching their hands, keyboard, and screen. Off by default. Its **Room video** sub-option, shown once Auxiliary Device is on, adds a 360° video of the room recorded on the phone before the test. |
+| **Candidate Video Recording** <Badge color="orange" size="sm">Paid</Badge> | Records the candidate's webcam video for the whole test, shown in the report's **Test Taker Recording** tab. |
 | **Impersonation Detection** <Badge color="orange" size="sm">Paid</Badge> | Compares photos taken during the test against the candidate's first photo and flags when a different person appears. |
 
-<Frame caption="The Proctoring Settings panel for a test in an assessment, with Room video under Auxiliary Device and the two paid options at the end">
-  <img src="/images/proctoring-settings-toggles.png" width="672" alt="Proctoring Settings dialog for a Quiz listing every toggle, with Auxiliary Device checked, an unchecked Room video option indented under it, and Candidate Video Recording and Impersonation Detection at the bottom, each with a +1 credit per test badge" />
+<Frame caption="The Proctoring Settings panel for a test in an assessment">
+  <img src="/images/proctoring-settings-toggles.png" width="672" alt="Proctoring Settings dialog with Room video under Auxiliary Device and the two paid options at the end" />
 </Frame>
-
-**Room video** appears only while **Auxiliary Device** is on. With it off, the phone is used for pairing and photos only.
 
 A related option, **Disable Copy & Paste**, lives with the test's anti-cheating settings rather than this panel. See [Anti-Cheating Settings](/anti-cheating-settings).
 
@@ -40,40 +38,10 @@ Some measures run on every attempt regardless of these toggles, such as device f
 
 ### Paid Options
 
-Two options cost **1 extra credit each**, per candidate, for every test where they are on. The panel marks them with a **+1 credit per test** badge.
-
-| Paid Option | What It Does |
-|---|---|
-| **Candidate Video Recording** | Records the candidate's webcam video for the whole test. The report gets a **Test Taker Recording** tab. |
-| **Impersonation Detection** | Compares photos taken during the test against the candidate's first photo and flags when a different person appears. |
-
-The extra credit is deducted when the candidate starts that test. See [Credit Deduction Policy](/credit-deduction-policy).
+**Candidate Video Recording** and **Impersonation Detection** each cost **1 extra credit** per candidate, for every test where they are on. The credit is deducted when the candidate starts that test. See [How Credits Work](/how-credits-work).
 
 <Note>
-**Impersonation Detection** needs **Capture Photo Before Start Test** and **Take Random Photos**. Ticking it ticks both, and unticking either one unticks it.
-</Note>
-
-Paid options exist only on tests inside an assessment. AI interviews do not have them, and **Impersonation Detection** is not offered on custom video response tests.
-
-## Defaults by Test Type
-
-New tests start with most settings **on**. The exceptions depend on the test type.
-
-**Auxiliary Device**, its **Room video** sub-option, and both paid options are off by default for every test type.
-
-| Test Type | Off by Default |
-|---|---|
-| **Quiz** (all variants) | Enforce Desktop |
-| **Programming, SQL, CSS, Typing** | None (all settings on) |
-| **Excel** | Record User Session |
-| **Video Response** | Detect Audio, Detect Face, Take Random Photos, Capture Photo Before Start Test, Record User Session, Enforce Full Screen, Enforce Desktop |
-| **Psychometric** | Detect Audio, Detect Face, Detect Switched Tab, Switched Tab Screenshot, Take Random Photos, Capture Photo Before Start Test, Enforce Full Screen, Prevent Multiple Monitors, Enforce Desktop |
-| **English Communication (CEFR)** | Detect Audio |
-| **AI Interview (One-way)** | Detect Audio, Enforce Desktop |
-| **AI Interview (Conversational)** | Detect Audio, Detect Face, Take Random Photos, Enforce Desktop |
-
-<Note>
-A few toggles are locked, not just defaulted. Camera-related options stay locked off for custom video response tests. Psychometric tests keep tab-switch detection locked off. AI interviews have their own locks, listed under [For AI Interviews](#for-ai-interviews).
+Paid options are off by default and exist only on tests inside an assessment. **Impersonation Detection** needs **Capture Photo Before Start Test** and **Take Random Photos**, so ticking it ticks both.
 </Note>
 
 ## Changing Settings
@@ -81,16 +49,11 @@ A few toggles are locked, not just defaulted. Camera-related options stay locked
 ### For Assessments
 
 <Steps>
-  <Step title="Open the assessment's Settings">
-    Open it from your assessment dashboard.
-  </Step>
-  <Step title="Go to the Test Order tab">
-    Find the test you want to modify and click **Edit Settings**.
+  <Step title="Open the assessment's Settings and go to the Test Order tab">
+    Click **Edit Settings** on the test you want to change.
   </Step>
   <Step title="Toggle the settings you need">
     Click **Save Settings**, then **Update**. Changes apply to future attempts of that test.
-
-    With paid options available, the shortcut at the top reads **Enable All Free Options**. It never turns a paid option on.
   </Step>
 </Steps>
 
@@ -105,21 +68,18 @@ A few toggles are locked, not just defaulted. Camera-related options stay locked
     From the [**AI Interviews** dashboard](https://equip.co/recruiter/ai-interviews/dashboard/), click **Settings** on the interview. See [Interview Settings](/interview-settings) for the rest of that page.
   </Step>
   <Step title="Expand Proctoring Settings and toggle what you need">
-    On one-way interviews it sits below **Main Settings** and **Timer Settings**. On conversational interviews it is under section 5, **Proctoring**. The locks below still apply.
+    On one-way interviews it sits below **Main Settings** and **Timer Settings**. On conversational interviews it is under section 5, **Proctoring**.
   </Step>
 </Steps>
 
 | Lock | Applies To |
 |---|---|
-| **Detect Audio** always off | Conversational interviews |
-| **Detect Audio** off when the template has audio or video questions | One-way interviews |
-| No **Show Webcam Preview** toggle (the interview has its own preview) | Conversational interviews |
+| **Detect Audio** is locked off | Conversational, and one-way with audio or video questions |
+| No **Show Webcam Preview** toggle | Conversational |
 | **Detect Switched Tab** stays on while **Switched Tab Screenshot** is on | Both |
 
-AI interviews have the **Room video** sub-option under **Auxiliary Device** too, but not the paid options.
-
 <Note>
-In the guided setup flow you pick a proctoring level instead: **None**, **Basic** (tab and app switches), **Standard** (tab switch, camera, mic, full screen) or **Enhanced** (Standard plus auxiliary device). **Enhanced** leaves **Room video** off, so turn it on afterwards in the settings if you want it.
+In the guided setup flow you pick a proctoring level instead: **None**, **Basic** (tab and app switches), **Standard** (tab switch, camera, mic, full screen) or **Enhanced** (Standard plus auxiliary device, without Room video).
 </Note>
 
 ## Related Resources
