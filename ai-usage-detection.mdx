@@ -31,17 +31,20 @@ The first two layers come from Equip's standard [proctoring settings](/proctorin
     Proctoring settings cannot be edited during creation, so create the assessment first, then open it from your dashboard.
   </Step>
   <Step title="Enable Auxiliary Device in the Test Order tab">
-    Turn on **Auxiliary Device** and click **Update**.
-    {/* screenshot: Test Order tab with the Auxiliary Device option enabled */}
+    Click **Edit Settings** on the test and tick **Auxiliary Device**.
 
-    <Frame caption="Auxiliary Device is the last option in a test's proctoring settings, which open from Edit Settings on the Test Order tab">
-      <img src="/images/ai-usage-detection/auxiliary-device-enabled.png" width="662" alt="Lower part of the Proctoring Settings dialog for a programming test, listing Record User Session checked, Show Webcam Preview unchecked and Auxiliary Device checked with the note Candidate will have to pair their phone to their computer to take the test, above the Cancel and Save Settings buttons" />
+    To also get a 360° video of the room, recorded on the phone before the test, tick **Room video** under it. Leave it off and the phone is used for pairing and photos only.
+
+    Click **Save Settings**, then **Update**.
+
+    <Frame caption="Room video appears under Auxiliary Device once the device is ticked, in the proctoring settings that open from Edit Settings on the Test Order tab">
+      <img src="/images/ai-usage-detection/auxiliary-device-enabled.png" width="672" alt="Lower part of the Proctoring Settings dialog listing Record User Session checked, Show Webcam Preview unchecked, Auxiliary Device checked with the note Candidate will have to pair their phone to their computer to take the test, Room video checked and indented under it with the note Before the test, the candidate records a 360 degree video of the room on the phone, then the unchecked paid options Candidate Video Recording and Impersonation Detection, above the Cancel and Save Settings buttons" />
     </Frame>
   </Step>
 </Steps>
 
 <Note>
-Auxiliary Device proctoring is **free**, with no extra credit cost. It is disabled by default.
+Auxiliary Device proctoring and **Room video** are **free**, with no extra credit cost. Both are off by default.
 </Note>
 
 ### How to enable it for AI interviews
@@ -51,11 +54,11 @@ Auxiliary Device proctoring is **free**, with no extra credit cost. It is disabl
     Open the interview from [**AI Interviews**](https://equip.co/recruiter/ai-interviews/dashboard/) and go to its settings.
   </Step>
   <Step title="Turn on Auxiliary Device under Proctoring Settings">
-    Expand **Proctoring Settings** and turn on **Auxiliary Device**.
+    Expand **Proctoring Settings** and turn on **Auxiliary Device**. **Room video** then appears under it, off until you turn it on.
   </Step>
 </Steps>
 
-When creating an interview in the setup flow, the **Enhanced** proctoring level turns on Auxiliary Device along with the other options.
+When creating an interview in the setup flow, the **Enhanced** proctoring level turns on Auxiliary Device along with the other options. It leaves **Room video** off.
 
 ### What candidates do
 
@@ -64,8 +67,8 @@ When creating an interview in the setup flow, the **Enhanced** proctoring level 
     The candidate opens the test on a computer, then scans the QR code on screen with their phone to pair the two devices.
     {/* screenshot: QR code pairing screen shown to the candidate */}
   </Step>
-  <Step title="Record a scan of the surroundings">
-    This video is uploaded for you to review later.
+  <Step title="Record a video of the room">
+    Only when **Room video** is on. The candidate records a 360° video of the room on the phone before the test.
   </Step>
   <Step title="Position the phone">
     The phone's camera feed shows their keyboard and hands, and Equip captures a screenshot of it every few seconds.
@@ -80,9 +83,9 @@ If the phone locks, the candidate sees a warning on their computer that the came
 
 ## Reviewing Flags
 
-With Auxiliary Device enabled, the candidate's report adds the phone's evidence: the **surroundings video** and periodic **keyboard screenshots**. For AI interviews, look in the report's **Proctoring** tab.
+With Auxiliary Device enabled, the candidate's report adds the phone's evidence: periodic **keyboard screenshots**, plus the **room video** when **Room video** was on. For AI interviews, look in the report's **Proctoring** tab.
 
-{/* screenshot: candidate report showing the surroundings video and keyboard screenshots from the auxiliary device */}
+{/* screenshot: candidate report showing the room video and keyboard screenshots from the auxiliary device */}
 
 If the **Trust Score** is low, watch both for signs of a second device or another person.
 
@@ -93,6 +96,6 @@ If something looks suspicious but inconclusive, play back the [Session Recording
 ## Related Resources
 
 - [AI Proctoring](/ai-proctoring) - Overview of how Equip's automated proctoring works
-- [Proctoring Settings](/proctoring-settings) - All per-test proctoring toggles, including Auxiliary Device
+- [Proctoring Settings](/proctoring-settings) - All per-test proctoring toggles, including Auxiliary Device and Room video
 - [Interview Reports](/interview-reports) - Where to find the Proctoring tab for AI interviews
 - [Trust Score](/trust-score) - How to read the reliability score on every candidate report

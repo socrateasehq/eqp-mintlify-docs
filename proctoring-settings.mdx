@@ -7,7 +7,7 @@ Every test in an assessment and every AI interview carries its own **proctoring 
 
 ## Available Settings
 
-Each test has 12 proctoring toggles.
+Each test has the proctoring toggles below. The two marked **Paid** are [paid options](#paid-options), available on tests inside an assessment.
 
 | Setting | What It Does |
 |---|---|
@@ -22,11 +22,15 @@ Each test has 12 proctoring toggles.
 | **Enforce Full Screen** | Candidates cannot take the test without entering full-screen mode. |
 | **Enforce Desktop** | Candidates can only use a desktop or laptop. |
 | **Record User Session** | Records the candidate's screen and actions (mouse clicks, keyboard typing) as they attempt the test. |
-| **Auxiliary Device** | Candidates must pair their phone as a second camera watching their hands, keyboard, and screen. |
+| **Auxiliary Device** | Candidates must pair their phone as a second camera watching their hands, keyboard, and screen. Its **Room video** sub-option also has the candidate record a 360° video of the room on the phone before the test. |
+| **Candidate Video Recording** <Badge color="orange" size="sm">Paid</Badge> | Records the candidate's webcam video for the whole test. |
+| **Impersonation Detection** <Badge color="orange" size="sm">Paid</Badge> | Compares photos taken during the test against the candidate's first photo and flags when a different person appears. |
 
-<Frame caption="The Proctoring Settings panel with its toggles">
-  <img src="/images/proctoring-settings-toggles.png" alt="Proctoring Settings panel for a Quiz" />
+<Frame caption="The Proctoring Settings panel for a test in an assessment, with Room video under Auxiliary Device and the two paid options at the end">
+  <img src="/images/proctoring-settings-toggles.png" width="672" alt="Proctoring Settings dialog for a Quiz listing every toggle, with Auxiliary Device checked, an unchecked Room video option indented under it, and Candidate Video Recording and Impersonation Detection at the bottom, each with a +1 credit per test badge" />
 </Frame>
+
+**Room video** appears only while **Auxiliary Device** is on. With it off, the phone is used for pairing and photos only.
 
 A related option, **Disable Copy & Paste**, lives with the test's anti-cheating settings rather than this panel. See [Anti-Cheating Settings](/anti-cheating-settings).
 
@@ -34,11 +38,28 @@ A related option, **Disable Copy & Paste**, lives with the test's anti-cheating 
 Some measures run on every attempt regardless of these toggles, such as device fingerprinting, IP recording, and multi-session detection. See [AI Proctoring](/ai-proctoring).
 </Tip>
 
+### Paid Options
+
+Two options cost **1 extra credit each**, per candidate, for every test where they are on. The panel marks them with a **+1 credit per test** badge.
+
+| Paid Option | What It Does |
+|---|---|
+| **Candidate Video Recording** | Records the candidate's webcam video for the whole test. The report gets a **Test Taker Recording** tab. |
+| **Impersonation Detection** | Compares photos taken during the test against the candidate's first photo and flags when a different person appears. |
+
+The extra credit is deducted when the candidate starts that test. See [Credit Deduction Policy](/credit-deduction-policy).
+
+<Note>
+**Impersonation Detection** needs **Capture Photo Before Start Test** and **Take Random Photos**. Ticking it ticks both, and unticking either one unticks it.
+</Note>
+
+Paid options exist only on tests inside an assessment. AI interviews do not have them, and **Impersonation Detection** is not offered on custom video response tests.
+
 ## Defaults by Test Type
 
 New tests start with most settings **on**. The exceptions depend on the test type.
 
-**Auxiliary Device** is off by default for every test type.
+**Auxiliary Device**, its **Room video** sub-option, and both paid options are off by default for every test type.
 
 | Test Type | Off by Default |
 |---|---|
@@ -68,6 +89,8 @@ A few toggles are locked, not just defaulted. Camera-related options stay locked
   </Step>
   <Step title="Toggle the settings you need">
     Click **Save Settings**, then **Update**. Changes apply to future attempts of that test.
+
+    With paid options available, the shortcut at the top reads **Enable All Free Options**. It never turns a paid option on.
   </Step>
 </Steps>
 
@@ -93,8 +116,10 @@ A few toggles are locked, not just defaulted. Camera-related options stay locked
 | No **Show Webcam Preview** toggle (the interview has its own preview) | Conversational interviews |
 | **Detect Switched Tab** stays on while **Switched Tab Screenshot** is on | Both |
 
+AI interviews have the **Room video** sub-option under **Auxiliary Device** too, but not the paid options.
+
 <Note>
-In the guided setup flow you pick a proctoring level instead: **None**, **Basic** (tab and app switches), **Standard** (tab switch, camera, mic, full screen) or **Enhanced** (Standard plus auxiliary device).
+In the guided setup flow you pick a proctoring level instead: **None**, **Basic** (tab and app switches), **Standard** (tab switch, camera, mic, full screen) or **Enhanced** (Standard plus auxiliary device). **Enhanced** leaves **Room video** off, so turn it on afterwards in the settings if you want it.
 </Note>
 
 ## Related Resources

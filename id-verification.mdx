@@ -26,12 +26,12 @@ Without this add-on, the **Capture Photo Before Start Test** proctoring setting 
 
 ## Impersonation Detection
 
-**Impersonation Detection** uses AI to watch the camera feed across the entire session and raises a flag when the person on camera does not match.
+**Impersonation Detection** compares photos taken during the test against the candidate's first photo, and flags when a different person appears.
 
 | Add-on | When it runs | What it catches |
 |---|---|---|
 | **ID Card Verification** | Once, at the start of the test | A test-taker whose face or name does not match the ID |
-| **Impersonation Detection** | Continuously, throughout the session | A different person appearing on camera after the test has started |
+| **Impersonation Detection** | On the photos taken during the test | A different person appearing on camera after the test has started |
 
 <Tip>
 If an attempt is flagged, open the **Proctoring** tab of the candidate's report to review the photo evidence alongside the [Trust Score](/trust-score).
@@ -39,9 +39,33 @@ If an attempt is flagged, open the **Proctoring** tab of the candidate's report 
 
 ## Enabling These Add-Ons
 
-Both add-ons are switched off by default, and they are not among the per-test proctoring toggles you configure yourself.
+Both add-ons are switched off by default.
 
-To add them, reach out to the Equip team through the in-app chat or write to hello@equip.co. The team will confirm pricing and enable the checks for you.
+### Impersonation Detection
+
+**Impersonation Detection** is a paid option in each test's [Proctoring Settings](/proctoring-settings). You turn it on yourself, per test.
+
+<Steps>
+  <Step title="Open the assessment's Settings">
+    Go to the **Test Order** tab and click **Edit Settings** on the test.
+  </Step>
+  <Step title="Tick Impersonation Detection">
+    This also ticks **Capture Photo Before Start Test** and **Take Random Photos**, which it needs. Unticking either one unticks Impersonation Detection.
+  </Step>
+  <Step title="Save">
+    Click **Save Settings**, then **Update**.
+  </Step>
+</Steps>
+
+| Detail | Impersonation Detection |
+|---|---|
+| **Cost** | 1 extra credit per candidate, for each test where it is on |
+| **When it is deducted** | When the candidate starts that test |
+| **Where it is available** | Tests inside an assessment, except custom video response tests. AI interviews do not have it. |
+
+### ID Card Verification
+
+**ID Card Verification** is not among the per-test proctoring toggles. To add it, reach out to the Equip team through the in-app chat or write to hello@equip.co.
 
 At no extra cost, Equip already runs device fingerprinting, IP recording with geolocation, and multi-session detection on every attempt. See [Proctoring Settings](/proctoring-settings).
 
@@ -52,6 +76,6 @@ Equip has a self-serve public demo of ID verification and impersonation detectio
 ## Related Resources
 
 - [AI Proctoring](/ai-proctoring) - Overview of everything Equip's proctoring monitors during a test
-- [Proctoring Settings](/proctoring-settings) - The standard per-test toggles, including Capture Photo Before Start Test
+- [Proctoring Settings](/proctoring-settings) - The per-test toggles and paid options, including Impersonation Detection
 - [Trust Score](/trust-score) - How to read the 0 to 100% reliability score on every report
 - [Session Recording](/session-recording) - Replay a candidate's screen when you need to verify a flag
