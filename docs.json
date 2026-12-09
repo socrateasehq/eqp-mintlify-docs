@@ -357,6 +357,10 @@
   },
   "redirects": [
     {
+      "source": "/id-verification",
+      "destination": "/impersonation-detection"
+    },
+    {
       "source": "/documents-in-custom-tests",
       "destination": "/custom-quiz-question-types"
     },
